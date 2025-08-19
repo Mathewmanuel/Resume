@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Form 1</h2>
+    <form action="/form1.html">
+        <fieldset>
+            <legend>Personal information</legend>
+        <label for="name">first Name</label><br>
+        <input type="text" name="1name" id="name" value="enter your name"><br>
+        <label for="secondname">Second Name</label><br>
+        <input type="text" name="2name" id ="secondname" value="enter your second name"><br>
+        <label for="Gender">select your gender</label><br>
+        <input type="radio" name="gender" id="mgender" value="Male">
+        <label for ="mgender">Male</label><br>
+        <input type="radio" id="fgender" value="Female">
+        <label for="fgender">Female</label><br>
+        <input type="radio" name="gender" id="other" value="others">
+        <label for="other">others</label><br>
+        <label for="choose degree">Choose UG Degree:</label><br>
+            <select id="degree" name="degree" size="5" multiple>
+            <option value="B.E" id="be" name="B.E">Bachelors in Engineering</option>
+            <option value="B.Tech" id="btech" name="B.Tech">Bachelors in Technology</option>
+            <option value="B.Sc" id="bsc" name="B.Sc">Bachelors in Science</option>
+            <option value="B.Com" id="bcom" name="B.Com">Bachelors in Commerce</option>
+            <option value="B.A" id="ba" name="B.A">Bachelors in Arts</option>
+            <option value="BBA" id="bba" name="BBA">Bachelors in Business Administration</option>
+            <option value="BCA" id="bca" name="BCA">Bachelors in Computer Applications</option> 
+        </select><br>  
+        </fieldset>       
+        <input type="submit" id="other" name="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

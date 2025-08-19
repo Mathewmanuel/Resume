@@ -1,0 +1,48 @@
+
+body{
+    margin: 20px 20px;
+    background-color:#ebf6f5;
+    background-size: cover;
+
+   
+}
+header{
+ background: #494D5F;
+ background-size: cover;
+ padding: 20px 0px;
+ color: antiquewhite;
+ 
+}
+ .div1 {
+        background-color: #ffa8b6;
+        
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+#thiruvalluvar {
+            background-color: #5cbdb9;
+}
+
+.divintern{
+    
+    background-color:#A28089 ;
+    color: antiquewhite;
+    border-color: rgb(163, 246, 211);
+}
+footer{
+    background-color: #494D5F;
+    color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px 0px;
+    text-align: center;
+}
+#io5{
+    text-align: left;
+}
+aside{
+    color: antiquewhite;
+    float: right;
+    width: 260;
+    background-color: salmon;
+    margin: 20px;
+}
